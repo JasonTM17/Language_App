@@ -49,7 +49,7 @@
     "react-dom": "^18.3.0",
     "tailwind-merge": "^2.2.0",
     "zod": "^3.22.0",
-    "zustand": "^4.5.0"
+    "zustand": "^5.0.13"
   },
   "devDependencies": {
     "@playwright/test": "^1.60.0",
